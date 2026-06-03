@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskFlow Pro</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- LOGIN -->
+
+    <div id="loginScreen" class="card">
+
+        <div class="logo">⚡</div>
+
+        <h1>TaskFlow Pro</h1>
+
+        <p class="subtitle">
+            Organiza tus tareas. Aumenta tu productividad.
+        </p>
+
+        <button id="loginBtn">
+            Entrar con Google
+        </button>
+
+    </div>
+
+    <!-- APP -->
+
+    <div id="appScreen" class="card" style="display:none;">
+
+        <div class="header">
+
+            <div>
+                <h1>⚡ TaskFlow Pro</h1>
+                <p id="userEmail"></p>
+            </div>
+
+            <button id="logoutBtn">
+                Cerrar sesión
+            </button>
+
+        </div>
+
+        <div class="taskForm">
+
+            <input
+                type="text"
+                id="taskInput"
+                placeholder="Nueva tarea">
+
+            <input
+                type="datetime-local"
+                id="taskDate">
+
+            <button id="addTaskBtn">
+                Añadir
+            </button>
+
+        </div>
+
+        <div id="taskList"></div>
+
+    </div>
+
+    <script type="module" src="app.js"></script>
+
+</body>
+
+</html>
